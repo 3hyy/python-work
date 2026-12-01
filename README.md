@@ -12,6 +12,7 @@
 | `20244080115_胡勇彦_hw02.ipynb` | HW02 作业 |
 | `20244080115_胡勇彦_hw03.ipynb` | HW03 作业 |
 | `HW04/` | HW04：正则表达式与结构化网页数据（12 道正则练习 + 维基百科气候表抓取） |
+| `HW05/` | HW05：UNIX/Linux 命令与文件处理（wget/split/wc/grep/sed + Shell 脚本，WSL Ubuntu 中运行） |
 | `20244080115_胡勇彦_exp01.ipynb` 等 | EXP01：Python 基础与数据处理入门 |
 | `20244080115_胡勇彦_exp02.ipynb` | EXP02 实验 |
 | `20244080115_胡勇彦_exp03.ipynb` | EXP03 实验 |
