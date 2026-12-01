@@ -8,6 +8,7 @@
 | 目录/文件 | 内容 |
 | --- | --- |
 | `HW01/` | HW01：Data Types, Functions and Conditionals（数据类型、函数与条件语句） |
+| `HW04/` | HW04：正则表达式与结构化网页数据（12 道正则练习 + 维基百科气候表抓取） |
 | `20244080115_胡勇彦_exp01.ipynb` 等 | EXP01：Python 基础与数据处理入门（独立 conda 环境 `exp01`，Python 3.12 + Jupyter） |
 
 ---
